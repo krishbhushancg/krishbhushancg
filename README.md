@@ -1,450 +1,184 @@
-<div align="center">
 
-<img src="./banner.svg" width="100%" alt="Krish Bhushan Banner"/>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-    <img src="./dark.svg" alt="Krish Bhushan — animated developer profile banner" width="1180">
-  </picture>
-</p>
+\<!-- ======================================================= -->
 
-<br/>
+\<!--                  KRISH BHUSHAN                          -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=850&lines=%3C+Building+the+future%2C+one+commit+at+a+time+%2F%3E;B.Tech+CSE+%7C+AI%2FML;HTML+%E2%9A%A1+CSS+%E2%9A%A1+JavaScript+%E2%9A%A1+Python;Learning+%E2%80%A2+Building+%E2%80%A2+Exploring;Status%3A+Always+Learning+%F0%9F%9F%A2" alt="Typing SVG"/>
+\<!--             NEON BLACK DEVELOPER PROFILE                -->
 
-<br/><br/>
+\<!-- ======================================================= -->
 
-[![Profile Views](https://komarev.com/ghpvc/?username=krishbhushancg\&label=PROFILE+VIEWS\&color=0f0c29\&style=for-the-badge)](https://github.com/krishbhushancg)
-[![Followers](https://img.shields.io/github/followers/krishbhushancg?label=FOLLOWERS\&style=for-the-badge\&color=302b63)](https://github.com/krishbhushancg?tab=followers)
-[![Stars](https://img.shields.io/github/stars/krishbhushancg?label=STARS\&style=for-the-badge\&color=24243e)](https://github.com/krishbhushancg?tab=repositories)
+\<div align="center">
 
-<br/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=000000&height=180&section=header&text=KRISH%20BHUSHAN&fontSize=48&fontColor=39FF14&animation=fadeIn&fontAlignY=38&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE&descSize=15&descAlignY=60&descColor=00F5FF](https://capsule-render.vercel.app/api?type=waving\&color=000000\&height=180\&section=header\&text=KRISH%20BHUSHAN\&fontSize=48\&fontColor=39FF14\&animation=fadeIn\&fontAlignY=38\&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE\&descSize=15\&descAlignY=60\&descColor=00F5FF)" width="100%" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-krishbhushancg-0d1117?style=for-the-badge\&logo=github\&logoColor=00F5FF)](https://github.com/krishbhushancg)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Krish%20Bhushan-0d1117?style=for-the-badge\&logo=linkedin\&logoColor=00F5FF)](https://www.linkedin.com/in/krish-bhushan-299b46427/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-H25RI5G6iO-0d1117?style=for-the-badge\&logo=leetcode\&logoColor=00F5FF)](https://leetcode.com/H25RI5G6iO/)
-[![Gmail](https://img.shields.io/badge/Email-Contact-0d1117?style=for-the-badge\&logo=gmail\&logoColor=00F5FF)](mailto:krish.bhushan.cg@gmail.com)
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&duration=3000\&pause=1000\&color=39FF14\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+%F0%9F%91%8B;I)'m+Krish+Bhushan;Python+%7C+JavaScript+Developer;Exploring+AI%2C+ML+%26+Web+Development;Turning+Ideas+Into+Reality+%E2%9A%A1" />
 
-<br/><br/>
+\<br/>
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+\<a href="[https://github.com/krishbhushancg](https://github.com/krishbhushancg)">
+\<img src="[https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=39FF14](https://img.shields.io/badge/GitHub-000000?style=for-the-badge\&logo=github\&logoColor=39FF14)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/krish-bhushan](https://www.linkedin.com/in/krish-bhushan)">
+\<img src="[https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00F5FF](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge\&logo=linkedin\&logoColor=00F5FF)"/>
+\</a>
+\<a href="[https://leetcode.com/u/H25RI5G6iO/](https://leetcode.com/u/H25RI5G6iO/)">
+\<img src="[https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=39FF14](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge\&logo=leetcode\&logoColor=39FF14)"/>
+\</a>
 
-</div>
+\<img src="[https://komarev.com/ghpvc/?username=krishbhushancg&label=PROFILE+VIEWS&color=39FF14&style=flat-square](https://komarev.com/ghpvc/?username=krishbhushancg\&label=PROFILE+VIEWS\&color=39FF14\&style=flat-square)" />
 
-<br/>
+\</div>
 
 ---
 
-## `> whoami`
+## `> whoami.exe`
 
-<table align="center">
-<tr>
-<td width="55%">
+```python
+class Developer:
 
-```javascript
-const krish = {
-    name: "Krish Bhushan",
+    def __init__(self):
+        self.name = "Krish Bhushan"
+        self.education = "B.Tech CSE (AI)"
+        self.university = "Swaminarayan University"
 
-    education: {
-        degree: "B.Tech",
-        branch: "Computer Science Engineering",
-        specialization: "AI",
-        university: "Swaminarayan University"
-    },
+        self.languages = ["Python", "JavaScript"]
+        self.web = ["HTML", "CSS"]
+        self.tools = ["Git", "GitHub"]
 
-    interests: [
-        "Software Engineering",
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Web Development",
-        "Problem Solving"
-    ],
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Web Development",
+            "Data Structures & Algorithms"
+        ]
 
-    stack: [
-        "Python",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Git",
-        "GitHub"
-    ],
+        self.status = "Always Learning"
 
-    mindset: "Learn • Build • Explore",
+    def motto(self):
+        return "Learn. Build. Explore."
 
-    status: "Always Learning 🟢"
-};
-
-console.log("Hello, World!");
+me = Developer()
+print(me.motto())
 ```
-
-</td>
-
-<td width="45%" align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode&theme=dark" />
-
-<br/><br/>
-
-```text
-┌──────────────────────────┐
-│       SYSTEM STATUS      │
-├──────────────────────────┤
-│ Education   : B.Tech     │
-│ Domain      : CSE        │
-│ Focus       : AI / ML    │
-│ Mode        : Learning   │
-│ Status      : ONLINE 🟢  │
-└──────────────────────────┘
-```
-
-</td>
-</tr>
-</table>
-
-<br/>
-
----
 
 ## `> about_me.exe`
 
-<div align="center">
-
-```text
-╔══════════════════════════════════════════════════════════════════════╗
-║                         KRISH BHUSHAN                              ║
-║                                                                      ║
-║  B.Tech Computer Science Engineering student specializing in AI/ML  ║
-║  at Swaminarayan University.                                        ║
-║                                                                      ║
-║  Focused on developing strong foundations in programming,           ║
-║  software engineering, web development and artificial intelligence. ║
-║                                                                      ║
-║  Currently learning through projects, problem solving,              ║
-║  experimentation and continuous technical practice.                 ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
-<br/>
-
-### `> current_objectives`
-
-* Building strong **Computer Science fundamentals**
-* Improving **Python programming**
-* Developing **JavaScript & Web Development** skills
-* Exploring **Artificial Intelligence & Machine Learning**
-* Practicing **Data Structures & Algorithms**
-* Learning through hands-on projects
-* Growing as a future **Software Engineer**
-
-<br/>
-
----
-
-## `> education.info()`
-
-<div align="center">
-
-|  🎓 Degree |        🏫 University        |             🧠 Specialization            |
-| :--------: | :-------------------------: | :--------------------------------------: |
-| **B.Tech** | **Swaminarayan University** | **Computer Science Engineering — AI** |
-
-</div>
-
-<br/>
+- 🎓 B.Tech Computer Science Engineering student specializing in AI.
+- 💻 Passionate about programming and software development.
+- 🐍 Learning Python and strengthening problem-solving skills.
+- ⚡ Exploring JavaScript and modern web technologies.
+- 🧠 Interested in Artificial Intelligence and Machine Learning.
+- 🚀 Love building projects and experimenting with new ideas.
 
 ---
 
 ## `> tech_stack.render()`
 
-<div align="center">
+\<div align="center">
 
-### `Languages`
+### LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=python,js&theme=dark" />
+\<img src="[https://skillicons.dev/icons?i=python,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,js,html,css\&theme=dark)" />
 
-<br/><br/>
+### TOOLS & TECHNOLOGIES
 
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge\&logo=python\&logoColor=00F5FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge\&logo=javascript\&logoColor=00F5FF)
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,vercel\&theme=dark)" />
 
-<br/><br/>
-
-### `Web Development`
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
-
-<br/><br/>
-
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge\&logo=html5\&logoColor=00F5FF)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge\&logo=css3\&logoColor=00F5FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge\&logo=javascript\&logoColor=00F5FF)
-
-<br/><br/>
-
-### `Development Tools`
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-
-<br/><br/>
-
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge\&logo=git\&logoColor=00F5FF)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge\&logo=github\&logoColor=00F5FF)
-![VS Code](https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge\&logo=visual-studio-code\&logoColor=00F5FF)
-
-</div>
-
-<br/>
+\</div>
 
 ---
 
-## `> ai_ml.init()`
+## `> current_projects.exe`
 
-<div align="center">
+\<div align="center">
 
-```text
-                 ┌──────────────────────────────┐
-                 │       AI / ML JOURNEY        │
-                 └──────────────┬───────────────┘
-                                │
-             ┌──────────────────┼──────────────────┐
-             │                  │                  │
-             ▼                  ▼                  ▼
-        PROGRAMMING        MACHINE LEARNING    INTELLIGENCE
-             │                  │                  │
-             ▼                  ▼                  ▼
-           Python          ML Fundamentals      AI Concepts
-             │                  │                  │
-             └──────────────────┼──────────────────┘
-                                │
-                                ▼
-                       BUILD • EXPERIMENT
-                                │
-                                ▼
-                         REAL-WORLD SYSTEMS
-```
+\<a href="[https://triageq.vercel.app/](https://triageq.vercel.app/)">
+\<img src="[https://img.shields.io/badge/TRIAGEQ-LIVE%20PROJECT-000000?style=for-the-badge&logo=vercel&logoColor=39FF14](https://img.shields.io/badge/TRIAGEQ-LIVE%20PROJECT-000000?style=for-the-badge\&logo=vercel\&logoColor=39FF14)"/>
+\</a>
 
-</div>
+**TriageQ — Smart Clinic Queue Management**
 
-<br/>
+A real-time clinic triage and patient queue management concept designed to prioritize patients according to urgency.
 
----
+**Other areas I'm building in:**
 
-## `> learning.focus()`
+- Python programming projects
+- JavaScript and DOM projects
+- Interactive frontend experiences
+- Student management and automation projects
 
-<div align="center">
-
-| Area                        | Current Focus                             |
-| :-------------------------- | :---------------------------------------- |
-| 🐍 **Python**               | Programming & problem solving             |
-| ⚡ **JavaScript**            | Programming & web development             |
-| 🌐 **Web Development**      | HTML, CSS & JavaScript                    |
-| 🧠 **AI / ML**              | Building foundational knowledge           |
-| 🧩 **DSA**                  | Logical and algorithmic problem solving   |
-| 🔧 **Git / GitHub**         | Version control & project management      |
-| 💻 **Software Engineering** | Building clean and maintainable solutions |
-
-</div>
-
-<br/>
-
----
-
-## `> coding_profiles.connect()`
-
-<div align="center">
-
-<a href="https://leetcode.com/H25RI5G6iO/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-
-<br/><br/>
-
-<img src="https://leetcard.jacoblin.cool/H25RI5G6iO?theme=dark&font=Syne&ext=heatmap" alt="LeetCode Stats"/>
-
-</div>
-
-<br/>
+\</div>
 
 ---
 
 ## `> github.analytics()`
 
-<div align="center">
+\<div align="center">
 
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=krishbhushancg&show_icons=true&hide_border=true&bg_color=000000&title_color=39FF14&icon_color=00F5FF&text_color=FFFFFF&ring_color=39FF14](https://github-readme-stats.vercel.app/api?username=krishbhushancg\&show_icons=true\&hide_border=true\&bg_color=000000\&title_color=39FF14\&icon_color=00F5FF\&text_color=FFFFFF\&ring_color=39FF14)" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=krishbhushancg&theme=tokyonight&hide_border=true&background=0d1117&ring=00F5FF&fire=8A2BE2&currStreakLabel=00F5FF&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff" height="180" alt="GitHub Streak"/>
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=krishbhushancg&layout=compact&hide_border=true&bg_color=000000&title_color=39FF14&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=krishbhushancg\&layout=compact\&hide_border=true\&bg_color=000000\&title_color=39FF14\&text_color=FFFFFF)" />
 
-<br/><br/>
+\<br/>
 
+\<img src="[https://streak-stats.demolab.com?user=krishbhushancg&theme=black-ice&hide_border=true&background=000000&ring=39FF14&fire=00F5FF&currStreakLabel=39FF14&sideLabels=00F5FF&dates=FFFFFF](https://streak-stats.demolab.com?user=krishbhushancg\&theme=black-ice\&hide_border=true\&background=000000\&ring=39FF14\&fire=00F5FF\&currStreakLabel=39FF14\&sideLabels=00F5FF\&dates=FFFFFF)" width="75%"/>
 
-
-</div>
-
-<br/>
-
----
-
-## `> github.metrics()`
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=PUBLIC%20REPOSITORIES&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkrishbhushancg&color=0d1117&labelColor=0d1117&logo=github&logoColor=00F5FF" />
-
-<img src="https://img.shields.io/github/last-commit/krishbhushancg/krishbhushancg?style=for-the-badge&label=LAST%20COMMIT&color=0d1117&labelColor=0d1117&logo=git&logoColor=00F5FF" />
-
-<img src="https://img.shields.io/github/commit-activity/y/krishbhushancg?style=for-the-badge&label=YEARLY%20COMMITS&color=0d1117&labelColor=0d1117&logo=github&logoColor=00F5FF" />
-
-</div>
-
-<br/>
+\</div>
 
 ---
 
+## `> contribution.graph()`
 
+\<div align="center">
+
+### 3D CONTRIBUTION VISUALIZATION
+
+\<img src="./profile-3d-contrib/profile-night-green.svg" width="95%" alt="3D GitHub contribution graph"/>
+
+### CONTRIBUTION SNAKE
+
+\<img src="[https://raw.githubusercontent.com/krishbhushancg/krishbhushancg/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/krishbhushancg/krishbhushancg/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake"/>
+
+\</div>
 
 ---
 
-## `> contribution.snake()`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
-
-</div>
-
-<br/>
-
----
-
-## `> projects.status()`
-
-<div align="center">
+## `> currently_learning()`
 
 ```text
-┌───────────────────────────────────────────────────────┐
-│                   PROJECT PIPELINE                    │
-├───────────────────────────────────────────────────────┤
-│                                                       │
-│  STATUS: BUILDING                                     │
-│                                                       │
-│  → Python Projects                         [ACTIVE]   │
-│  → JavaScript Projects                     [ACTIVE]   │
-│  → Web Development                         [ACTIVE]   │
-│  → AI / ML Exploration                     [LEARNING] │
-│                                                       │
-│  More projects coming as the journey continues...    │
-│                                                       │
-└───────────────────────────────────────────────────────┘
+[01] Python                  [ LEARNING ]
+[02] JavaScript              [ LEARNING ]
+[03] Data Structures         [ LEARNING ]
+[04] Artificial Intelligence [ EXPLORING ]
+[05] Machine Learning        [ EXPLORING ]
+[06] Web Development         [ BUILDING ]
 ```
-
-</div>
-
-<br/>
-
----
-
-## `> currently.exe`
-
-```yaml
-name: Krish Bhushan
-
-education:
-  degree: "B.Tech"
-  branch: "Computer Science Engineering"
-  specialization: "Artificial Intelligence & Machine Learning"
-  university: "Swaminarayan University"
-
-learning:
-  - Python
-  - JavaScript
-  - HTML
-  - CSS
-  - Data Structures & Algorithms
-  - Artificial Intelligence
-  - Machine Learning
-  - Software Engineering
-
-building:
-  - Programming Projects
-  - Web Development Projects
-  - Technical Experiments
-
-exploring:
-  - AI / ML
-  - Software Engineering
-  - Web Development
-  - Problem Solving
-
-mindset:
-  - "Learn"
-  - "Build"
-  - "Explore"
-
-status: "ONLINE 🟢"
-```
-
-<br/>
 
 ---
 
 ## `> connect.init()`
 
-<div align="center">
+\<div align="center">
 
-<a href="mailto:krish.bhushan.cg@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+**Have an idea? Let's build something amazing together.**
 
-<a href="https://www.linkedin.com/in/krish-bhushan-299b46427/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+\<a href="[https://github.com/krishbhushancg](https://github.com/krishbhushancg)"> \<img src="[https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=39FF14](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge\&logo=github\&logoColor=39FF14)"/> \</a> \<a href="[https://www.linkedin.com/in/krish-bhushan](https://www.linkedin.com/in/krish-bhushan)"> \<img src="[https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00F5FF](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge\&logo=linkedin\&logoColor=00F5FF)"/> \</a> \<a href="mailto\:krish.bhushan.cg\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=39FF14](https://img.shields.io/badge/EMAIL-000000?style=for-the-badge\&logo=gmail\&logoColor=39FF14)"/> \</a>
 
-<a href="https://github.com/krishbhushancg">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://leetcode.com/H25RI5G6iO/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-
-<br/><br/>
+\<br/>\<br/>
 
 ```text
-┌──────────────────────────────────────────────┐
-│                                              │
-│        Let's connect and build together.     │
-│                                              │
-│        STATUS: AVAILABLE FOR COLLAB 🟢       │
-│                                              │
-└──────────────────────────────────────────────┘
+╔══════════════════════════════════════════════╗
+║                                              ║
+║       STATUS : ONLINE                        ║
+║       MISSION : KEEP BUILDING                ║
+║       MINDSET : NEVER STOP LEARNING          ║
+║                                              ║
+╚══════════════════════════════════════════════╝
 ```
 
-</div>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=000000&height=110&section=footer&fontColor=39FF14](https://capsule-render.vercel.app/api?type=waving\&color=000000\&height=110\&section=footer\&fontColor=39FF14)" width="100%"/>
 
-<br/>
+**⚡ CODE • LEARN • BUILD • REPEAT ⚡**
 
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=150&section=footer" width="100%" alt="Footer Wave"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=%3E+Thanks+for+visiting+my+profile.;%3E+Keep+learning.+Keep+building.;%3E+See+you+in+the+next+commit." alt="Footer Typing SVG"/>
-
-<br/><br/>
-
-<code>⚡ CODE • LEARN • BUILD • REPEAT ⚡</code>
-
-<br/><br/>
-
-<a href="https://github.com/krishbhushancg">
-<img src="https://img.shields.io/badge/@krishbhushancg-0d1117?style=for-the-badge&logo=github&logoColor=00F5FF" />
-</a>
-
-</div>
+\</div>
