@@ -1,20 +1,4 @@
 
-<!-- ===================================================== -->
-<!-- NEXUS // GITHUB PROFILE README -->
-<!-- NEON BLUE + CYAN + BLACK -->
-<!-- ===================================================== -->
-
-<a id="navigation-console"></a>
-
-<!-- TOP LEFT HUD -->
-
-<div align="left">
-
-<img src="https://img.shields.io/badge/●_NEXUS-SYSTEM_ONLINE-00E5FF?style=for-the-badge&labelColor=050505"/>
-<img src="https://img.shields.io/badge/SECURITY-ENCRYPTED-008CFF?style=for-the-badge&labelColor=050505"/>
-
-</div>
-
 <!-- HERO -->
 
 <div align="center">
